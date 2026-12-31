@@ -1,10 +1,10 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
-- **Mã đề:** 04
-- **Họ tên:**
-- **Lớp:**
+- **Mã đề:** 04 
+- **Họ tên:**ĐOÀN BẢO DUY
+- **Lớp:** HCM-KS26-CNTT1
 - **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Windows
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
 
 ## 4.7. Responsive mobile-first
